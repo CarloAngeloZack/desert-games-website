@@ -6,7 +6,20 @@
 <meta name="robots" content="noindex, nofollow">
 <title>The Desert Games | Dubai 2027</title>
 <meta name="description" content="The Desert Games: a premium pairs functional fitness event for Dubai, from the team behind Essex Games. Coming 2027.">
+<meta name="theme-color" content="#150b07">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Desert Games">
+<meta property="og:title" content="The Desert Games | Dubai 2027">
+<meta property="og:description" content="A premium pairs functional fitness event for Dubai, from the team behind Essex Games. Coming 2027.">
+<meta property="og:image" content="https://desert-games-website.vercel.app/assets/hero-desktop-poster.jpg">
+<meta property="og:url" content="https://desert-games-website.vercel.app/">
+<meta property="og:locale" content="en_AE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://desert-games-website.vercel.app/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsEvent","name":"The Desert Games","description":"A premium pairs functional fitness event for Dubai, from the team behind Essex Games.","sport":"Functional fitness","location":{"@type":"Place","name":"Dubai, United Arab Emirates (venue to be announced)","address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"}},"organizer":{"@type":"Organization","name":"The Desert Games","url":"https://desert-games-website.vercel.app/","email":"info@thedesertgames.com"},"image":"https://desert-games-website.vercel.app/assets/hero-desktop-poster.jpg"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
 <style>
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -28,6 +41,9 @@ a{color:#f4a64a}a:hover{color:#ffc47a}
 .dg-s7{grid-column:span 7}.dg-s5{grid-column:span 5}
 .dg-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .dg-h1{margin:0;text-align:center;font-weight:100;font-size:clamp(60px,12.4cqw,230px);line-height:1;letter-spacing:.02em;white-space:nowrap;color:#fff}
+.dg-vcrop{position:relative;overflow:hidden;border-radius:22px;aspect-ratio:4/5;max-height:640px;width:100%;justify-self:center;background:#150b07}
+.dg-vcrop video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;transform:scale(1.35);transform-origin:50% 40%;display:block}
+@container (max-width:900px){.dg-vcrop{order:1!important;max-height:560px}}
 .dg-mob{display:none}
 @container (max-width:900px){.dg-links{display:none}.dg-menu{display:flex}.dg-two{grid-template-columns:minmax(0,1fr)}.dg-s7,.dg-s5{grid-column:span 12}}
 @media (prefers-reduced-motion:reduce){.dg-vid{display:none}}
@@ -67,6 +83,7 @@ a{color:#f4a64a}a:hover{color:#ffc47a}
 <filter id="dgRimS" x="-20%" y="-20%" width="140%" height="140%"><feOffset in="SourceAlpha" dx="1.4" dy="0.8" result="o"></feOffset><feComposite in="SourceAlpha" in2="o" operator="out" result="e"></feComposite><feFlood flood-color="#ffc874"></feFlood><feComposite in2="e" operator="in" result="r"></feComposite><feMerge><feMergeNode in="SourceGraphic"></feMergeNode><feMergeNode in="r"></feMergeNode></feMerge></filter>
 <filter id="dgGrain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter>
 </defs></svg>
+<main id="top">
 <section style="position: relative">
 <div class="dg-hero">
 <div class="dg-desk" style="position: absolute; inset: 0">
@@ -120,6 +137,19 @@ a{color:#f4a64a}a:hover{color:#ffc47a}
 </header>
 </div>
 </section>
+<section id="heat" style="padding: clamp(56px,7cqw,112px) max(5cqw,16px); background: #1d100a">
+<div class="dg-two" style="max-width: 1240px; margin: 0 auto">
+<div style="display: flex; flex-direction: column; gap: 20px; order: 2">
+<h2 style="margin: 0; font-size: clamp(34px,4.4cqw,56px); line-height: 1.04; font-weight: 300; letter-spacing: -.02em">Heavy work.<br><em style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400">Hot ground.</em></h2>
+<p style="margin: 0; font-size: 17px; color: #d8c4ac; max-width: 480px">Dubai in the heat is part of the challenge. The Desert Games is built around two athletes pushing each other through it, side by side.</p>
+<p style="margin: 0; font-size: 17px; color: #d8c4ac; max-width: 480px">The full race format will be announced.</p>
+</div>
+<div class="dg-vcrop" style="order: 1">
+<video autoplay muted loop playsinline preload="none" poster="assets/hero-mobile-poster.jpg" src="assets/hero-mobile.mp4" aria-label="Athlete pushing a sled across a desert dune at sunset"></video>
+</div>
+</div>
+</section>
+
 <section id="event" style="padding: clamp(56px,7cqw,112px) max(5cqw,16px)">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px,4cqw,48px)">
 <div class="dg-two" style="align-items: end">
@@ -195,15 +225,16 @@ a{color:#f4a64a}a:hover{color:#ffc47a}
 </div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px">
-<div style="height: 110px; border: 1.5px dashed #b89a7c; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #7a5a44">Partner logo</div>
-<div style="height: 110px; border: 1.5px dashed #b89a7c; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #7a5a44">Partner logo</div>
-<div style="height: 110px; border: 1.5px dashed #b89a7c; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #7a5a44">Partner logo</div>
-<div style="height: 110px; border: 1.5px dashed #b89a7c; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #7a5a44">Partner logo</div>
+<div style="height: 110px; border: 1.5px dashed #b89a7c; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #5a3f2d">Partner logo</div>
+<div style="height: 110px; border: 1.5px dashed #b89a7c; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #5a3f2d">Partner logo</div>
+<div style="height: 110px; border: 1.5px dashed #b89a7c; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #5a3f2d">Partner logo</div>
+<div style="height: 110px; border: 1.5px dashed #b89a7c; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #5a3f2d">Partner logo</div>
 </div>
 </div>
 </section>
 
 
+</main>
 <footer style="padding: 48px max(5cqw,16px) 40px; background: #0e0704">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px">
 <img src="assets/logo-white.png" alt="The Desert Games, built in the heat" style="height: 58px; width: auto; display: block">

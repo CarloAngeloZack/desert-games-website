@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://desert-games-website.vercel.app/sitemap.xml
