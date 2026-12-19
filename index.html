@@ -41,9 +41,6 @@ a{color:#f4a64a}a:hover{color:#ffc47a}
 .dg-s7{grid-column:span 7}.dg-s5{grid-column:span 5}
 .dg-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .dg-h1{margin:0;text-align:center;font-weight:100;font-size:clamp(60px,12.4cqw,230px);line-height:1;letter-spacing:.02em;white-space:nowrap;color:#fff}
-.dg-vcrop{position:relative;overflow:hidden;border-radius:22px;aspect-ratio:4/5;max-height:640px;width:100%;justify-self:center;background:#150b07}
-.dg-vcrop video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;transform:scale(1.35);transform-origin:50% 40%;display:block}
-@container (max-width:900px){.dg-vcrop{order:1!important;max-height:560px}}
 .dg-mob{display:none}
 @container (max-width:900px){.dg-links{display:none}.dg-menu{display:flex}.dg-two{grid-template-columns:minmax(0,1fr)}.dg-s7,.dg-s5{grid-column:span 12}}
 @media (prefers-reduced-motion:reduce){.dg-vid{display:none}}
@@ -137,19 +134,6 @@ a{color:#f4a64a}a:hover{color:#ffc47a}
 </header>
 </div>
 </section>
-<section id="heat" style="padding: clamp(56px,7cqw,112px) max(5cqw,16px); background: #1d100a">
-<div class="dg-two" style="max-width: 1240px; margin: 0 auto">
-<div style="display: flex; flex-direction: column; gap: 20px; order: 2">
-<h2 style="margin: 0; font-size: clamp(34px,4.4cqw,56px); line-height: 1.04; font-weight: 300; letter-spacing: -.02em">Heavy work.<br><em style="font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400">Hot ground.</em></h2>
-<p style="margin: 0; font-size: 17px; color: #d8c4ac; max-width: 480px">Dubai in the heat is part of the challenge. The Desert Games is built around two athletes pushing each other through it, side by side.</p>
-<p style="margin: 0; font-size: 17px; color: #d8c4ac; max-width: 480px">The full race format will be announced.</p>
-</div>
-<div class="dg-vcrop" style="order: 1">
-<video autoplay muted loop playsinline preload="none" poster="assets/hero-mobile-poster.jpg" src="assets/hero-mobile.mp4" aria-label="Athlete pushing a sled across a desert dune at sunset"></video>
-</div>
-</div>
-</section>
-
 <section id="event" style="padding: clamp(56px,7cqw,112px) max(5cqw,16px)">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px,4cqw,48px)">
 <div class="dg-two" style="align-items: end">
